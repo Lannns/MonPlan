@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MonPlan</string>
+    <string name="screen_title">MonPlan</string>
+    <string name="screen_subtitle">Трекер расходов</string>
+    <string name="info_description">Об авторе</string>
+
+    <string name="label_amount">Сумма</string>
+    <string name="hint_amount">Например, 350</string>
+    <string name="label_category">Категория</string>
+    <string name="category_food">Еда</string>
+    <string name="category_transport">Транспорт</string>
+    <string name="category_fun">Развлечения</string>
+    <string name="btn_add">Добавить расход</string>
+    <string name="btn_limits">Установить лимит на день</string>
+
+    <string name="expenses_empty">Пока пусто. Добавь первый расход.</string>
+    <string name="expense_line">%1$d ₽ — %2$s</string>
+    <string name="total_format">Итого: %1$d ₽</string>
+    <string name="limit_info_format">Лимит на день: %1$d ₽</string>
+    <string name="limit_info_none">Лимит на день: не задан</string>
+    <string name="limit_warning">Превышен лимит %1$d ₽</string>
+    <string name="error_amount">Введи сумму больше нуля</string>
+
+    <string name="limits_title">Лимиты</string>
+    <string name="limits_subtitle">Задай предельные суммы. Дневной лимит подсвечивает итог на главном экране.</string>
+    <string name="label_day_limit">Лимит на день, ₽</string>
+    <string name="label_week_limit">Лимит на неделю, ₽</string>
+    <string name="label_month_limit">Лимит на месяц, ₽</string>
+    <string name="btn_save_limits">Сохранить</string>
+    <string name="btn_back_link">Назад</string>
+    <string name="error_limit">Введи дневной лимит (0 или больше)</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="settings_subtitle">Управление данными приложения.</string>
+    <string name="history_title">История расходов</string>
+    <string name="history_hint">Удаляет все добавленные расходы и обнуляет итог.</string>
+    <string name="btn_clear_history">Очистить историю</string>
+    <string name="history_cleared">История очищена</string>
+
+    <string name="title_author">Об авторе</string>
+    <string name="avatar_description">Фотография автора</string>
+    <string name="btn_back">Назад</string>
+    <string name="author_text">Индивидуальный проект на тему «Трекер расходов» по дисциплине «МДК.01.03. Разработка мобильных приложений».\n\nПроект подготовила студентка Смирнова Светлана группы 402-ИС-23.\n\nРуководитель проекта Кусков Ф.В.</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="screen_bg">#F3ECE2</color>
+    <color name="card_stroke">#C6B7A2</color>
+    <color name="chip_stroke">#C6B7A2</color>
+    <color name="input_bg">#F3ECE2</color>
+    <color name="text_primary">#531B24</color>
+    <color name="text_secondary">#CC6A2931</color>
+
+    <color name="accent">#6A2931</color>
+    <color name="accent_dark">#531B24</color>
+    <color name="accent_light">#E7D8C3</color>
+
+    <color name="food_bg">#E7D8C3</color>
+    <color name="food_stroke">#6A2931</color>
+    <color name="food_icon">#6A2931</color>
+    <color name="transport_bg">#E7D8C3</color>
+    <color name="transport_stroke">#6A2931</color>
+    <color name="transport_icon">#6A2931</color>
+    <color name="fun_bg">#E7D8C3</color>
+    <color name="fun_stroke">#6A2931</color>
+    <color name="fun_icon">#6A2931</color>
+
+    <color name="danger">#9E2F2F</color>
+    <color name="danger_bg">#F3DAD5</color>
+
+    <color name="status_bar">#E7D8C3</color>
+</resources>
